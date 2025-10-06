@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1000" viewBox="0 0 1000 1000">
+  <g stroke="#fab387" stroke-width="80" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="1">
+    <!-- Shackle -->
+    <path d="M300 400 V300 A200 200 0 0 1 700 300 V400"/>
+    <!-- Body -->
+    <rect x="150" y="400" width="700" height="500" rx="80"/>
+    <!-- Keyhole -->
+    <circle cx="500" cy="600" r="40"/>
+    <path d="M500 640 V740"/>
+  </g>
+</svg>

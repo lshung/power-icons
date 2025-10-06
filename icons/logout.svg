@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1000" viewBox="0 0 1000 1000">
+  <g stroke="#fab387" stroke-width="80" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="1">
+    <!-- Outer line -->
+    <path d="M600 300 V100 H100 V900 H600 V700"/>
+    <!-- Arrow -->
+    <path d="M300 500 H900 M790 390 L900 500 L790 610"/>
+  </g>
+</svg>

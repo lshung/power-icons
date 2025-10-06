@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1000" viewBox="0 0 1000 1000">
+  <g stroke="#fab387" stroke-width="80" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="1">
+    <!-- Circle -->
+    <circle cx="500" cy="500" r="400"/>
+    <!-- Vertical lines -->
+    <path d="M400 300 V700"/>
+    <path d="M600 300 V700"/>
+  </g>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1000" viewBox="0 0 1000 1000">
+  <g stroke="#fab387" stroke-width="80" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="1">
+    <!-- Circle 3/4 -->
+    <path d="M500 900 A400 400 0 1 1 900 500" transform="rotate(45, 500, 500)"/>
+    <!-- Arrow -->
+    <path d="M790 390 L900 500 L960 360" transform="rotate(45, 500, 500)"/>
+  </g>
+</svg>
